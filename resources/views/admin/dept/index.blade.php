@@ -64,7 +64,7 @@
                             @if($student->deptStudent && $student->deptStudent->payed > 0)
                                 <span class="badge bg-label-warning">Partially Paid</span>
                             @elseif($student->status === null)
-                                <span class="badge bg-label-info">Disabled</span>
+                                <span class="badge bg-label-info">Paused</span>
                             @elseif( $student->status <= 0 )
                                 <span class="badge bg-label-danger">Debtor</span>
                             @else
